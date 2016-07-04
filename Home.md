@@ -1,0 +1,2 @@
+# Visualisierungsprojekt
+## Vorüberlegungen
