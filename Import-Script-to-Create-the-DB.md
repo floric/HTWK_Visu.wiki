@@ -4,7 +4,7 @@
 - we need this trigger to monitor the columns - so we can savely insert the osm data (the filter of osmfilter is not exactly) 
 - now our import.sh uses osmconvert64 to create a filtered.csv
 - then the script creates a inserts.sql, by parsing and changing the csv to a huge INSERT INTO statement
-- if a valid sql is created, we can now import all data into the db: life_quality
+- if a valid sql is created, we can now import all data into the schema: `life_quality`
 
 ## How to use it?
 - install mysql 5.6 server with: `sudo apt-get install mysql-server-5.6`
