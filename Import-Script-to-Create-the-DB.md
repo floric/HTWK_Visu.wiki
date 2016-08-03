@@ -7,6 +7,8 @@
 - if a valid sql is created, we can now import all data into the db: life_quality
 
 ## How to use it?
+- install mysql 5.6 server with: `sudo apt-get install mysql-server-5.6`
+- use the credentials: username - 'root',password - ''
 - use the import-file like this if you want to clean the db and create a new one with the osm:
 `bin/import.sh -c -f data/sachsen-filtered.osm`
 
