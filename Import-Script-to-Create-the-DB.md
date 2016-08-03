@@ -11,6 +11,7 @@
 - use the credentials: `username - 'root',password - ''`
 - use the import-file like this if you want to clean the db and create a new one with the osm:
 `bin/import.sh -c -f data/sachsen-filtered.osm`
+- and if you want to import additionaly, only: `bin/import.sh -f data/sachsen-filtered.osm`
 
 ## Warning on insert???
 If you got this warning:
