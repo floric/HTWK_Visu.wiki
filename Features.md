@@ -1,5 +1,4 @@
 ## Nice To Have - Feature
-- Categorie-Zelle in Tabelle anklicken und damit alle Categorien des gleichen Typs auswählen / nicht auswählen
 - Autoscale für Zoom:
  - zeichnen wenn keine Bewegung des Mausrads mehr aktiv ist (Drag_Detected???), anstatt bei jeder Bewegung zu zeichnen
  - dadurch dann MaxScore Autoscale aktivieren
